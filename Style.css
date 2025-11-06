@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Nokora&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.home-back {
+  width: 100vw;
+  height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y29kZXJ8ZW58MHx8MHx8fDA%3D&w=1000&q=80");
+  background-size: cover;
+  background-position: center;
+}
+.container {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+.top-menu {
+  width: 100%;
+  height: 60px;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  font-family: "Angkor", serif;
+  font-size: 28px;
+  color: gold;
+}
+.menu-item {
+  color: white;
+  margin-right: 20px;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+.profile-area {
+  position: absolute;
+  top: 110px;
+  right: 50px;
+  width: 60%;
+  height: 50%;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+  padding: 10px;
+}
+.profile-area h2 {
+  font-family: "Angkor", serif;
+  font-size: 36px;
+  margin-bottom: -25px;
+}
+.profile-area h3 {
+  font-family: "Momo Trust Display", serif;
+  font-size: 24px;
+  margin-bottom: -5px;
+}
+.profile-area img {
+  width: 130px;
+  height: 150px;
+  border-radius: 10%;
+  margin-bottom: -30px;
+  border: 2px solid green;
+}
+.skill-program img {
+  width: 50px;
+  height: 50px;
+  padding: 5px;
+  margin-right: 10px;
+}
+.social-links {
+  margin-top: 30px;
+}
